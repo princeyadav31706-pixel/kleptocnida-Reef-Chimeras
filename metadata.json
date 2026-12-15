@@ -1,0 +1,6 @@
+{
+  "name": "Kleptocnida: Reef Chimera",
+  "description": "Bioluminescent marine biology survival roguelite where you evolve as a nudibranch stealing stinging nematocysts and solar chloroplasts across vertical ocean biomes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

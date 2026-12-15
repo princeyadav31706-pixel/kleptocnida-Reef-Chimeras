@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="oceanBg" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#0a334d" />
+      <stop offset="100%" stop-color="#030b16" />
+    </radialGradient>
+    <linearGradient id="slugBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="55%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+    <linearGradient id="cerataGlow" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#oceanBg)" />
+  <!-- Outer caustic ring -->
+  <circle cx="256" cy="256" r="192" fill="none" stroke="#22d3ee" stroke-opacity="0.18" stroke-width="6" />
+  <!-- Cerata plumes (left & right wings) -->
+  <g stroke="#0f172a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="url(#cerataGlow)">
+    <path d="M210 215 C140 165, 95 190, 125 235 C150 250, 185 242, 210 232 Z" />
+    <path d="M302 215 C372 165, 417 190, 387 235 C362 250, 327 242, 302 232 Z" />
+    <path d="M206 275 C132 260, 102 300, 140 328 C166 335, 192 312, 208 292 Z" />
+    <path d="M306 275 C380 260, 410 300, 372 328 C346 335, 320 312, 304 292 Z" />
+    <path d="M220 330 C168 340, 160 380, 195 385 C215 382, 226 355, 232 340 Z" />
+    <path d="M292 330 C344 340, 352 380, 317 385 C297 382, 286 355, 280 340 Z" />
+  </g>
+  <!-- Mantle body -->
+  <path d="M256 128 C294 128, 316 178, 308 242 C300 310, 284 378, 256 404 C228 378, 212 310, 204 242 C196 178, 218 128, 256 128 Z" fill="url(#slugBody)" stroke="#e0f2fe" stroke-width="7" />
+  <!-- Rhinophores -->
+  <path d="M236 144 C222 110, 204 102, 196 116" fill="none" stroke="#67e8f9" stroke-width="10" stroke-linecap="round" />
+  <path d="M276 144 C290 110, 308 102, 316 116" fill="none" stroke="#67e8f9" stroke-width="10" stroke-linecap="round" />
+  <!-- Bioluminescent dorsal spots -->
+  <circle cx="256" cy="196" r="11" fill="#fde047" />
+  <circle cx="256" cy="248" r="13" fill="#67e8f9" />
+  <circle cx="256" cy="304" r="10" fill="#f472b6" />
+</svg>
